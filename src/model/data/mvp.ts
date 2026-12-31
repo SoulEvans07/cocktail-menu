@@ -837,7 +837,7 @@ export const cocktails: Cocktail[] = [
     image: {
       url: '/img/cocktails/aviation.jpg',
       card: { offX: -55 },
-      page: { offX: -55 },
+      page: {},
     },
   },
   {
