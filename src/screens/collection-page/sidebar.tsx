@@ -16,7 +16,7 @@ export function CollectionSidebar(props: CollectionSidebarProps) {
   const { selected, setSelected, disabled } = props;
 
   return (
-    <div className="relative flex w-12 flex-shrink-0 flex-col items-center overflow-y-scroll bg-indigo-400 py-2">
+    <div className="scrollbar-hidden relative flex w-12 flex-shrink-0 flex-col items-center overflow-y-scroll bg-indigo-400 py-2">
       <div
         key="all"
         className={cn(
