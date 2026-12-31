@@ -16,7 +16,7 @@ export function CollectionSidebar(props: CollectionSidebarProps) {
   const { selected, setSelected, disabled } = props;
 
   return (
-    <div className="relative flex w-12 flex-shrink-0 flex-col items-center bg-indigo-400 py-2">
+    <div className="relative flex w-12 flex-shrink-0 flex-col items-center overflow-y-scroll bg-indigo-400 py-2">
       <div
         key="all"
         className={cn(
@@ -58,8 +58,10 @@ export function CollectionSidebar(props: CollectionSidebarProps) {
         </div>
       ))}
       <Dialog>
-        <DialogTrigger className="mt-auto flex h-8 w-8 items-center justify-center rounded-full bg-indigo-200 active:bg-indigo-300">
-          <QrCode width={20} />
+        <DialogTrigger className="z-10 mt-auto pt-4">
+          <div className="flex aspect-square h-8 w-8 items-center justify-center rounded-full bg-indigo-200 active:bg-indigo-300">
+            <QrCode width={20} />
+          </div>
         </DialogTrigger>
         <DialogContent>
           <img src="/qrcode.png" alt="QR code of https://dionysus.club" />
