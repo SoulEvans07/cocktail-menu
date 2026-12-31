@@ -175,7 +175,7 @@ export const ingredients = [
     },
     tagIds: [],
     possibleUnitIds: [],
-    missing: true,
+    missing: false,
   },
   {
     id: 'champagne',
@@ -187,7 +187,7 @@ export const ingredients = [
     },
     tagIds: [],
     possibleUnitIds: [],
-    missing: true,
+    missing: false,
   },
   {
     id: 'coffee',
@@ -232,7 +232,7 @@ export const ingredients = [
     },
     tagIds: [],
     possibleUnitIds: [],
-    missing: true,
+    missing: false,
   },
   {
     id: 'cucumber',
@@ -244,7 +244,7 @@ export const ingredients = [
     },
     tagIds: [],
     possibleUnitIds: [],
-    missing: true,
+    missing: false,
   },
   {
     id: 'dark-rum',
@@ -278,7 +278,7 @@ export const ingredients = [
     },
     tagIds: [],
     possibleUnitIds: [],
-    missing: true,
+    missing: false,
   },
   {
     id: 'egg-white',
@@ -494,7 +494,7 @@ export const ingredients = [
     },
     tagIds: [],
     possibleUnitIds: [],
-    missing: true,
+    missing: false,
   },
   {
     id: 'orgeat',
@@ -529,7 +529,7 @@ export const ingredients = [
     },
     tagIds: [],
     possibleUnitIds: [],
-    missing: true,
+    missing: false,
   },
   {
     id: 'rye-whisky',
@@ -631,7 +631,7 @@ export const ingredients = [
     },
     tagIds: [],
     possibleUnitIds: [],
-    missing: true,
+    missing: false,
   },
   {
     id: 'triple-sec',
@@ -655,6 +655,18 @@ export const ingredients = [
     tagIds: [],
     possibleUnitIds: [],
     missing: true,
+  },
+  {
+    id: 'violet-liqueur',
+    name: 'Violet liqueur',
+    description: '',
+    image: {
+      url: '/img/ingredients/violet-liqueur.jpg',
+      icon: {},
+    },
+    tagIds: [],
+    possibleUnitIds: [],
+    missing: false,
   },
   {
     id: 'vodka',
@@ -818,7 +830,7 @@ export const cocktails: Cocktail[] = [
     recipe: [
       { ingredientId: 'gin', unitId: 'ml', amount: 60 },
       { ingredientId: 'lemon-juice', unitId: 'ml', amount: 15 },
-      { ingredientId: 'violet-syrup', unitId: 'ml', amount: 15 },
+      { ingredientId: 'violet-liqueur', unitId: 'ml', amount: 15 },
       { ingredientId: 'maraschino-liqueur', unitId: 'ml', amount: 7.5 },
     ],
     tagIds: ['gin'],
