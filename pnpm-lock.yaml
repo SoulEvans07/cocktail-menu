@@ -14,6 +14,9 @@ importers:
       '@faker-js/faker':
         specifier: ^8.3.1
         version: 8.4.1
+      '@lglab/react-qr-code':
+        specifier: ^1.9.0
+        version: 1.9.0(react@18.3.1)
       '@radix-ui/colors':
         specifier: ^3.0.0
         version: 3.0.0
@@ -856,6 +859,18 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
+
+  '@lglab/react-qr-code@1.9.0':
+    resolution: {integrity: sha512-gqTmdILnYOxlpN3f4/5kz/izd6OoDpMwmS2NqxKaN4eAAMQAFcsHEIFMdVd4aklFVkyBt9CLaWRv08uLxVnczg==}
+    peerDependencies:
+      react: ^18 || ^19
+      react-native: '>=0.82'
+      react-native-svg: '>=15'
+    peerDependenciesMeta:
+      react-native:
+        optional: true
+      react-native-svg:
+        optional: true
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -4000,6 +4015,10 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
+
+  '@lglab/react-qr-code@1.9.0(react@18.3.1)':
+    dependencies:
+      react: 18.3.1
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:

@@ -1,12 +1,23 @@
 import { type MouseEvent } from 'react';
 import { QrCode } from 'lucide-react';
-import colors from 'tailwindcss/colors';
+import { ReactQRCode, type ReactQRCodeProps } from '@lglab/react-qr-code';
 
 import type { StateSetter } from '~/types/common';
 import { cn } from '~/utils/cn';
 import { cocktailGroups } from '~/model/data/populated';
 import { Dialog, DialogContent, DialogTrigger } from '~/components/layout/dialog';
 import { ScrollShadowWrapper } from '~/components/scroll-shadow-wrapper';
+
+const qrProps: Omit<ReactQRCodeProps, 'value'> = {
+  svgProps: {
+    width: '100%',
+    height: '100%',
+  },
+  marginSize: 1,
+  dataModulesSettings: { style: 'rounded' },
+  finderPatternInnerSettings: { style: 'rounded-sm' },
+  finderPatternOuterSettings: { style: 'rounded-sm' },
+};
 
 type CollectionSidebarProps = {
   selected: string;
@@ -66,7 +77,7 @@ export function CollectionSidebar(props: CollectionSidebarProps) {
             </div>
           </DialogTrigger>
           <DialogContent>
-            <img src="/qrcode.png" alt="QR code of https://dionysus.club" />
+            <ReactQRCode {...qrProps} value="https://old.dionysus.club" />
           </DialogContent>
         </Dialog>
       </div>
